@@ -1,0 +1,104 @@
+.xfs-badge {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 4px 0 2px;
+  font-size: 12px;
+  line-height: 1.25;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  user-select: none;
+}
+
+.xfs-pill,
+.xfs-stat,
+.xfs-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-weight: 600;
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+
+.xfs-stat {
+  background: rgba(29, 155, 240, 0.12);
+  color: #1d9bf0;
+  font-weight: 500;
+  border-color: rgba(29, 155, 240, 0.18);
+}
+
+.xfs-stat b { font-weight: 700; }
+
+.xfs-mutual {
+  background: rgba(0, 186, 124, 0.16);
+  color: #00ba7c;
+  border-color: rgba(0, 186, 124, 0.35);
+}
+
+.xfs-following {
+  background: rgba(29, 155, 240, 0.14);
+  color: #1d9bf0;
+  border-color: rgba(29, 155, 240, 0.3);
+}
+
+.xfs-followed-by {
+  background: rgba(249, 24, 128, 0.14);
+  color: #f91880;
+  border-color: rgba(249, 24, 128, 0.3);
+}
+
+.xfs-none {
+  background: rgba(113, 118, 123, 0.14);
+  color: #71767b;
+  border-color: rgba(113, 118, 123, 0.28);
+}
+
+.xfs-btn {
+  cursor: pointer;
+  transition: background 0.15s ease, opacity 0.15s ease, transform 0.05s ease;
+  font: inherit;
+  font-weight: 700;
+}
+
+.xfs-btn:active:not(:disabled) { transform: scale(0.97); }
+.xfs-btn:disabled { opacity: 0.55; cursor: default; }
+
+.xfs-btn-follow {
+  background: #1d9bf0;
+  color: #fff;
+  border-color: #1d9bf0;
+}
+.xfs-btn-follow:hover:not(:disabled) { background: #1a8cd8; }
+
+.xfs-btn-unfollow {
+  background: transparent;
+  color: #f4212e;
+  border-color: rgba(244, 33, 46, 0.45);
+}
+.xfs-btn-unfollow:hover:not(:disabled) { background: rgba(244, 33, 46, 0.12); }
+
+.xfs-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  transform: translateX(-50%) translateY(12px);
+  background: rgba(15, 20, 25, 0.92);
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  z-index: 999999;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.xfs-toast-show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
